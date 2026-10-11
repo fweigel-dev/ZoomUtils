@@ -4,6 +4,7 @@ import dev.fweigel.mobutils.core.client.ui.ModOptionsList;
 import dev.fweigel.mobutils.core.client.ui.ModOptionsList.CardSpec;
 import dev.fweigel.mobutils.core.client.ui.ModSettingsScreen;
 import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
@@ -28,7 +29,11 @@ public class ZoomUtilsScreen extends ModSettingsScreen {
     private static final double[] MAX_PRESETS     = {1.0, 0.5, 0.25, 0.125, 0.1, 0.05, 0.02, 0.01};
 
     public ZoomUtilsScreen() {
-        super(Component.translatable("zoomutils.screen.title"));
+        this(null);
+    }
+
+    public ZoomUtilsScreen(Screen parent) {
+        super(Component.translatable("zoomutils.screen.title"), parent);
     }
 
     @Override

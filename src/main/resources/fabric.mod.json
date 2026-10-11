@@ -8,8 +8,9 @@
 		"fweigel-dev"
 	],
 	"contact": {
-		"homepage": "",
-		"sources": ""
+		"homepage": "https://github.com/fweigel-dev/ZoomUtils",
+		"sources": "https://github.com/fweigel-dev/ZoomUtils",
+		"issues": "https://github.com/fweigel-dev/ZoomUtils/issues"
 	},
 	"license": "CC-BY-4.0",
 	"icon": "assets/zoomutils/icon.png",
@@ -17,6 +18,9 @@
 	"entrypoints": {
 		"client": [
 			"dev.fweigel.zoomutils.ZoomUtilsClient"
+		],
+		"modmenu": [
+			"dev.fweigel.zoomutils.ZoomUtilsModMenu"
 		]
 	},
 	"mixins": [
@@ -30,6 +34,9 @@
 		"minecraft": ">=26.3",
 		"java": ">=21",
 		"fabric-api": "*",
-		"fweigel-util-lib": ">=1.2.0"
+		"fweigel-util-lib": ">=1.7.0"
+	},
+	"suggests": {
+		"modmenu": "*"
 	}
 }
